@@ -1,0 +1,1 @@
+#define WINDOW_INIT_ERROR 1
